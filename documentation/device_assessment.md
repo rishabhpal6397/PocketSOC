@@ -1,0 +1,15 @@
+# Device Assessment — realme narzo 30A (RMX3171)
+
+- Model: RMX3171
+- Firmware: RMX3171_11_C.13 (Android 11, realme UI 2.0)
+- Security patch: 2023-03-05 (outdated; check for official OTA updates)
+- Verified boot: green (system intact)
+- Bootloader: locked
+- OEM unlocking: enabled
+- USB debugging: enabled
+- RAM: 3 GB | Storage: 32 GB (about 16 GB free in /data)
+- Power button: broken (needs Assistive Touch or alternative reboot method)
+
+## Root decision
+Deferred. Unlock and flashing require a PC at least once, and no permanent PC is available.
+Phases 2 to 5 run unrooted.
