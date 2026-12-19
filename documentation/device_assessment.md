@@ -16,3 +16,4 @@ Phases 2 to 5 run unrooted.
 - Baseline: factory reset completed before Phase 2 setup (clean state).
 - Phase 2 complete (firmware checked, latest official version). Phase 3 (root) deferred. Phase 4 started.
 - SSH on port 8022 validated (sshd -t OK, localhost login tested). Key-only login: [done/pending].
+- SSH: PasswordAuthentication no confirmed (grep). Port 8022 reachable on hotspot IP 10.27.169.46. Key login: verified.
