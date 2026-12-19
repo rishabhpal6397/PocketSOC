@@ -13,3 +13,4 @@
 ## Root decision
 Deferred. Unlock and flashing require a PC at least once, and no permanent PC is available.
 Phases 2 to 5 run unrooted.
+- Baseline: factory reset completed before Phase 2 setup (clean state).
