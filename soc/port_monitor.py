@@ -57,7 +57,7 @@ def main():
     xml_file = LOGS / f"scan_{target}_{stamp}.xml"
 
     subprocess.run(
-        ["nmap", "-sT", "-p", ports, "-oX", str(xml_file), target],
+        ["nmap", "-sT", "-sV", "-p", ports, "-oX", str(xml_file), target],
         check=True, capture_output=True,
     )
     current = parse_open_ports(xml_file)
